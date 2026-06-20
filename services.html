@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Talentis - Hiring & Placement Solutions</title>
+    <link rel="stylesheet" href="styles.css?v=3">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <style>
+        .page-hero {
+            background: linear-gradient(135deg, #004DA9 0%, #003A87 100%);
+            color: white;
+            padding: 100px 0 60px;
+            text-align: center;
+        }
+
+        .page-hero h1 {
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        .page-hero p {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 18px;
+        }
+
+        .service-section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .service-section-header h2 {
+            display: inline-block;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .service-section-header h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 25%;
+            width: 50%;
+            height: 3px;
+            background-color: var(--color-primary);
+        }
+
+        .service-grid-custom {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 32px;
+            margin-bottom: 80px;
+        }
+
+        .service-card-full {
+            padding: 48px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="Talentis" class="logo-img">
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <div class="mobile-menu-header">
+                    <img src="logo.png" alt="Talentis" style="height:32px;">
+                </div>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="contact.html" class="mobile-cta-link">📋 Post a Job Requirement</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+    <div class="nav-backdrop" id="navBackdrop"></div>
+
+
+    <header class="page-hero">
+        <div class="container">
+            <h1>Our Services</h1>
+            <p>End-to-end placement solutions for Pharma & Chemical industry</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <div class="service-section-header">
+                <h2>For Employers</h2>
+            </div>
+            <div class="service-grid-custom">
+                <div class="card service-card-full">
+                    <ion-icon name="business-outline"
+                        style="font-size: 40px; color: var(--color-primary); margin-bottom: 24px;"></ion-icon>
+                    <h3>Permanent Staffing</h3>
+                    <p class="text-light">We source, screen, and present qualified candidates for full-time roles across
+                        pharma and chemical plants, ensuring a perfect long-term fit.</p>
+                    <a href="contact.html" class="btn btn-primary" style="margin-top: 20px;">Inquire Now</a>
+                </div>
+                <div class="card service-card-full">
+                    <ion-icon name="people-circle-outline"
+                        style="font-size: 40px; color: var(--color-primary); margin-bottom: 24px;"></ion-icon>
+                    <h3>Bulk Hiring / Walk-in Drives</h3>
+                    <p class="text-light">Expertly organizing large-scale recruitment drives and campus placements for
+                        site expansions or new plant setups.</p>
+                    <a href="https://wa.me/919662266641" class="btn btn-primary" style="margin-top: 20px;">Discuss
+                        Drive</a>
+                </div>
+                <div class="card service-card-full">
+                    <ion-icon name="flask-outline"
+                        style="font-size: 40px; color: var(--color-primary); margin-bottom: 24px;"></ion-icon>
+                    <h3>Role-Specific Recruitment</h3>
+                    <p class="text-light">Specialized sourcing for Production, QA, QC, R&D, and Regulatory Affairs roles
+                        with deep functional understanding.</p>
+                </div>
+                <div class="card service-card-full">
+                    <ion-icon name="clipboard-outline"
+                        style="font-size: 40px; color: var(--color-primary); margin-bottom: 24px;"></ion-icon>
+                    <h3>Post Requirement</h3>
+                    <p class="text-light">Simply share your job description and let our experts handle the rest while
+                        you focus on your core business.</p>
+                    <a href="contact.html" class="btn btn-dark" style="margin-top: 20px;">Post Requirement →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-soft">
+        <div class="container">
+            <div class="service-section-header">
+                <h2>For Job Seekers</h2>
+            </div>
+            <div class="testimonial-grid">
+                <div class="card">
+                    <ion-icon name="search-circle-outline"
+                        style="font-size: 40px; color: var(--color-primary); margin-bottom: 20px;"></ion-icon>
+                    <h3>Job Matching</h3>
+                    <p class="text-light">We match your profile with active open positions in top companies across the
+                        Gujarat region.</p>
+                </div>
+                <div class="card">
+                    <ion-icon name="calendar-outline"
+                        style="font-size: 40px; color: var(--color-primary); margin-bottom: 20px;"></ion-icon>
+                    <h3>Interview Coordination</h3>
+                    <p class="text-light">Seamless coordination of interview schedules and preparation tips for
+                        candidates.</p>
+                </div>
+                <div class="card">
+                    <ion-icon name="notifications-outline"
+                        style="font-size: 40px; color: var(--color-primary); margin-bottom: 20px;"></ion-icon>
+                    <h3>Walk-in Alerts</h3>
+                    <p class="text-light">Real-time alerts for the latest walk-in interviews at reputed pharma companies
+                        via WhatsApp.</p>
+                    <a href="https://whatsapp.com/channel/0029Vb6ogHp3QxS4BQHrQG1a" class="btn btn-primary"
+                        style="background-color: var(--color-success); border: none; margin-top: 15px;">Join WhatsApp
+                        Channel</a>
+                </div>
+                <div class="card">
+                    <ion-icon name="document-text-outline"
+                        style="font-size: 40px; color: var(--color-primary); margin-bottom: 20px;"></ion-icon>
+                    <h3>Resume Writing</h3>
+                    <p class="text-light">Get a professionally crafted resume tailored for pharma & chemical industry
+                        roles — highlighting your skills and experience to stand out.</p>
+                </div>
+                <div class="card">
+                    <ion-icon name="people-outline"
+                        style="font-size: 40px; color: var(--color-primary); margin-bottom: 20px;"></ion-icon>
+                    <h3>Interview Preparation</h3>
+                    <p class="text-light">One-on-one mock interview sessions with industry-specific guidance to help you
+                        walk in confident and well-prepared.</p>
+                </div>
+                <div class="card">
+                    <ion-icon name="logo-linkedin"
+                        style="font-size: 40px; color: var(--color-primary); margin-bottom: 20px;"></ion-icon>
+                    <h3>LinkedIn Profile Upgrade</h3>
+                    <p class="text-light">We optimise your LinkedIn profile — headline, summary, skills and keywords —
+                        so recruiters find you first.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Global CTA -->
+    <section class="section"
+        style="background: linear-gradient(135deg, #004DA9 0%, #003A87 100%); color: white; text-align: center;">
+        <div class="container">
+            <h2 style="color: white;">Ready to Take the Next Step?</h2>
+            <p style="color: rgba(255,255,255,0.8); margin-bottom: 40px;">Call us, WhatsApp us, or drop your CV. We
+                respond fast.</p>
+            <div style="display: flex; gap: 16px; justify-content: center;">
+                <a href="https://wa.me/919662266691" class="btn"
+                    style="background: white; color: var(--color-primary);">💬 WhatsApp for Jobs</a>
+                <a href="https://wa.me/919662266641" class="btn btn-outline-white">💬 WhatsApp to Hire</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- INDUSTRIES WE SERVE -->
+    <section class="section">
+        <div class="container">
+            <h2 style="text-align:center;">Industries We Serve</h2>
+            <p class="text-light" style="text-align:center;margin-top:-2rem;margin-bottom:3rem;">Deep expertise across
+                every segment of Pharma &amp; Chemical manufacturing.</p>
+            <div class="industry-grid">
+                <div class="card industry-card" style="text-align:center;">
+                    <ion-icon name="medical-outline"
+                        style="font-size:44px;color:var(--color-primary);margin-bottom:20px;"></ion-icon>
+                    <h3>Pharmaceutical Manufacturing</h3>
+                    <p class="text-light">Sourcing talent for formulation and production lines.</p>
+                </div>
+                <div class="card industry-card" style="text-align:center;">
+                    <ion-icon name="flask-outline"
+                        style="font-size:44px;color:var(--color-primary);margin-bottom:20px;"></ion-icon>
+                    <h3>Chemical &amp; Petrochemical</h3>
+                    <p class="text-light">Expert placement for complex chemical processes.</p>
+                </div>
+                <div class="card industry-card" style="text-align:center;">
+                    <ion-icon name="construct-outline"
+                        style="font-size:44px;color:var(--color-primary);margin-bottom:20px;"></ion-icon>
+                    <h3>API &amp; Formulation Plants</h3>
+                    <p class="text-light">Specialized roles for active pharma ingredients.</p>
+                </div>
+                <div class="card industry-card" style="text-align:center;">
+                    <ion-icon name="checkmark-circle-outline"
+                        style="font-size:44px;color:var(--color-primary);margin-bottom:20px;"></ion-icon>
+                    <h3>Packaging, QC &amp; QA Roles</h3>
+                    <p class="text-light">Quality and precision in every hire.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FLOATING WHATSAPP -->
+    <a href="https://wa.me/919662266691" class="whatsapp-float" target="_blank">
+        <ion-icon name="logo-whatsapp"></ion-icon>
+    </a>
+
+    <footer class="site-footer">
+        <div class="sf-top">
+            <div class="container sf-top-inner">
+                <div class="sf-brand">
+                    <img src="logo.png" alt="Talentis HR Solutions" class="sf-logo">
+                    <p class="sf-tagline">Specialized in Pharma &amp; Chemical industry placements across India.</p>
+                    <div class="sf-socials">
+                        <a href="https://www.linkedin.com/company/talentishrsolutions/" target="_blank"
+                            class="sf-social" title="LinkedIn"><ion-icon name="logo-linkedin"></ion-icon></a>
+                        <a href="https://www.instagram.com/talentis.hr" target="_blank" class="sf-social"
+                            title="Instagram"><ion-icon name="logo-instagram"></ion-icon></a>
+                        <a href="https://www.facebook.com/share/1CUwtzhLUj/" target="_blank" class="sf-social"
+                            title="Facebook"><ion-icon name="logo-facebook"></ion-icon></a>
+                        <a href="https://x.com/talentishr" target="_blank" class="sf-social" title="Twitter/X"><ion-icon
+                                name="logo-twitter"></ion-icon></a>
+                        <a href="https://whatsapp.com/channel/0029Vb6ogHp3QxS4BQHrQG1a" target="_blank"
+                            class="sf-social sf-social-wa" title="WhatsApp Channel"><ion-icon
+                                name="logo-whatsapp"></ion-icon></a>
+                    </div>
+                </div>
+                <div class="sf-divider-v"></div>
+                <div class="sf-col">
+                    <div class="sf-col-badge seekers">👤 For Job Seekers</div>
+                    <a href="tel:+919662266691" class="sf-row">
+                        <div class="sf-icon"><ion-icon name="call-outline"></ion-icon></div>
+                        <div>
+                            <div class="sf-row-label">Call Us</div>
+                            <div class="sf-row-val">+91 96622 66691</div>
+                        </div>
+                    </a>
+                    <a href="https://wa.me/919662266691" target="_blank" class="sf-row sf-row-wa">
+                        <div class="sf-icon"><ion-icon name="logo-whatsapp"></ion-icon></div>
+                        <div>
+                            <div class="sf-row-label">WhatsApp</div>
+                            <div class="sf-row-val">+91 96622 66691</div>
+                        </div>
+                    </a>
+                    <a href="mailto:Cv@talentis.co.in" class="sf-row">
+                        <div class="sf-icon"><ion-icon name="mail-outline"></ion-icon></div>
+                        <div>
+                            <div class="sf-row-label">Send Your CV</div>
+                            <div class="sf-row-val">Cv@talentis.co.in</div>
+                        </div>
+                    </a>
+                    <a href="contact.html" class="sf-cta sf-cta-primary">Send Your CV →</a>
+                </div>
+                <div class="sf-divider-v"></div>
+                <div class="sf-col">
+                    <div class="sf-col-badge employers">🏢 For Employers</div>
+                    <a href="tel:+919662266641" class="sf-row">
+                        <div class="sf-icon"><ion-icon name="call-outline"></ion-icon></div>
+                        <div>
+                            <div class="sf-row-label">Call Us</div>
+                            <div class="sf-row-val">+91 96622 66641</div>
+                        </div>
+                    </a>
+                    <a href="https://wa.me/919662266641" target="_blank" class="sf-row sf-row-wa">
+                        <div class="sf-icon"><ion-icon name="logo-whatsapp"></ion-icon></div>
+                        <div>
+                            <div class="sf-row-label">WhatsApp</div>
+                            <div class="sf-row-val">+91 96622 66641</div>
+                        </div>
+                    </a>
+                    <a href="mailto:Contact@talentis.co.in" class="sf-row">
+                        <div class="sf-icon"><ion-icon name="mail-outline"></ion-icon></div>
+                        <div>
+                            <div class="sf-row-label">Post Requirement</div>
+                            <div class="sf-row-val">Contact@talentis.co.in</div>
+                        </div>
+                    </a>
+                    <a href="contact.html" class="sf-cta sf-cta-outline">Post a Requirement →</a>
+                </div>
+                <div class="sf-divider-v"></div>
+                <div class="sf-col sf-col-office">
+                    <div class="sf-col-badge office">📍 Our Office</div>
+                    <div class="sf-address">
+                        <ion-icon name="location-outline"></ion-icon>
+                        <span>4th Floor, B-401, Sonorous B-Wing,<br>Opp Circuit House,<br>Vapi – 396191, Gujarat</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="sf-bottom">
+            <div class="container sf-bottom-inner">
+                <p>© 2025 Talentis HR Solutions &nbsp;|&nbsp; Registered Office: 4th Floor, B-401, Sonorous B-Wing, Opp
+                    Circuit House, Vapi – 396191</p>
+                <p class="sf-bottom-right">Pharma &amp; Chemical Recruitment Specialists</p>
+            </div>
+        </div>
+    </footer>
+    <!-- SOCIAL SIDEBAR -->
+    <div class="social-sidebar">
+        <a href="https://www.instagram.com/talentis.hr" target="_blank" class="social-sidebar-btn instagram"><ion-icon
+                name="logo-instagram"></ion-icon></a>
+        <a href="https://www.facebook.com/share/1CUwtzhLUj/" target="_blank"
+            class="social-sidebar-btn facebook"><ion-icon name="logo-facebook"></ion-icon></a>
+        <a href="https://www.linkedin.com/company/talentishrsolutions/" target="_blank"
+            class="social-sidebar-btn linkedin"><ion-icon name="logo-linkedin"></ion-icon></a>
+        <a href="https://x.com/talentishr" target="_blank" class="social-sidebar-btn twitter"><ion-icon
+                name="logo-twitter"></ion-icon></a>
+    </div>
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+    <script src="script.js"></script>
+
+    <!-- CONTACT POPUP -->
+    <div class="contact-popup-wrap" id="contactPopup"
+        style="position:fixed!important;bottom:20px!important;right:20px!important;z-index:99999!important;">
+        <button class="contact-popup-trigger" id="contactPopupTrigger" aria-label="Contact Us">
+            <span class="trigger-closed">
+                <ion-icon name="chatbubble-ellipses-outline"></ion-icon>
+                Contact Us
+            </span>
+        </button>
+        <div class="contact-popup-box" id="contactPopupBox">
+            <div class="contact-popup-header">
+                <div class="contact-popup-logo">
+                    <img src="logo.png" alt="Talentis" style="height:28px;filter:brightness(0) invert(1);">
+                </div>
+                <p class="contact-popup-tagline">How can we help you today?</p>
+                <button class="contact-popup-close" id="contactPopupClose" aria-label="Close">
+                    <ion-icon name="close-outline"></ion-icon>
+                </button>
+            </div>
+            <div class="contact-popup-body">
+                <div class="contact-popup-section">
+                    <span class="contact-popup-section-label">👤 For Job Seekers</span>
+                    <a href="tel:+919662266691" class="contact-popup-row">
+                        <div class="contact-popup-icon call-icon"><ion-icon name="call-outline"></ion-icon></div>
+                        <div>
+                            <div class="contact-popup-value">+91 9662266691</div>
+                        </div>
+                    </a>
+                    <a href="https://wa.me/919662266691" target="_blank" class="contact-popup-row whatsapp-row">
+                        <div class="contact-popup-icon wa-icon"><ion-icon name="logo-whatsapp"></ion-icon></div>
+                        <div>
+                            <div class="contact-popup-value">+91 9662266691</div>
+                        </div>
+                    </a>
+                    <a href="mailto:Cv@talentis.co.in" class="contact-popup-row">
+                        <div class="contact-popup-icon mail-icon"><ion-icon name="mail-outline"></ion-icon></div>
+                        <div>
+                            <div class="contact-popup-value">Cv@talentis.co.in</div>
+                        </div>
+                    </a>
+                </div>
+                <div class="contact-popup-divider"></div>
+                <div class="contact-popup-section">
+                    <span class="contact-popup-section-label">🏢 For Employers</span>
+                    <a href="tel:+919662266641" class="contact-popup-row">
+                        <div class="contact-popup-icon call-icon"><ion-icon name="call-outline"></ion-icon></div>
+                        <div>
+                            <div class="contact-popup-value">+91 9662266641</div>
+                        </div>
+                    </a>
+                    <a href="https://wa.me/919662266641" target="_blank" class="contact-popup-row whatsapp-row">
+                        <div class="contact-popup-icon wa-icon"><ion-icon name="logo-whatsapp"></ion-icon></div>
+                        <div>
+                            <div class="contact-popup-value">+91 9662266641</div>
+                        </div>
+                    </a>
+                    <a href="mailto:Contact@talentis.co.in" class="contact-popup-row">
+                        <div class="contact-popup-icon mail-icon"><ion-icon name="mail-outline"></ion-icon></div>
+                        <div>
+                            <div class="contact-popup-value">Contact@talentis.co.in</div>
+                        </div>
+                    </a>

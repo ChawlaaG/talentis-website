@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Talentis HR Solutions</title>
+    <meta name="description" content="Get in touch with Talentis HR Solutions for pharma & chemical recruitment.">
+    <link rel="stylesheet" href="styles.css?v=3">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <style>
+    /* ── PAGE HERO ── */
+    .contact-hero {
+        background: linear-gradient(135deg, #004DA9 0%, #003A87 100%);
+        padding: 72px 0 48px;
+    }
+    .contact-hero nav-breadcrumb {
+        font-size: 13px; color: rgba(255,255,255,0.6); margin-bottom: 10px;
+    }
+    .contact-hero h1 { color: white; font-size: 42px; font-weight: 800; margin-bottom: 10px; }
+    .contact-hero p  { color: rgba(255,255,255,0.75); font-size: 16px; }
+
+    /* ── MAIN CONTACT CARD ── */
+    .contact-main { padding: 40px 0 32px; background: #EEF2F8; }
+    .contact-card {
+        background: white;
+        border-radius: 24px;
+        overflow: hidden;
+        box-shadow: 0 8px 48px rgba(0,77,169,0.10);
+        display: flex !important;
+        flex-direction: row !important;
+        align-items: stretch !important;
+        background: linear-gradient(to right, #003A87 0%, #003A87 380px, #F5F7FB 380px, #F5F7FB 100%);
+    }
+
+    /* Left panel */
+    .contact-left {
+        width: 380px;
+        flex-shrink: 0;
+        align-self: stretch !important;
+        background: linear-gradient(160deg, #004DA9 0%, #002e7a 100%);
+        padding: 40px 36px;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        justify-content: flex-start;
+        flex: 0 0 380px;
+        min-height: 100%;
+    }
+    .contact-left h2 { font-size: 26px; font-weight: 800; color: white; margin-bottom: 6px; }
+    .contact-left > p { color: rgba(255,255,255,0.7); font-size: 14px; margin-bottom: 28px; line-height: 1.5; }
+
+    .cl-section-title {
+        font-size: 11px; font-weight: 700; letter-spacing: 1.5px;
+        text-transform: uppercase; color: rgba(255,255,255,0.45);
+        margin-bottom: 10px; margin-top: 20px;
+    }
+    .cl-section-title:first-of-type { margin-top: 0; }
+
+    .cl-row {
+        display: flex; align-items: center; gap: 12px;
+        margin-bottom: 10px; text-decoration: none; color: white;
+        transition: opacity 0.2s;
+    }
+    .cl-row:hover { opacity: 0.8; }
+    .cl-icon {
+        width: 34px; height: 34px; border-radius: 8px;
+        background: rgba(255,255,255,0.12);
+        display: flex; align-items: center; justify-content: center;
+        flex-shrink: 0; font-size: 16px;
+    }
+    /* cl-text-label removed */
+    .cl-text-value { font-size: 15px; font-weight: 600; color: white; }
+
+    .cl-divider { height: 1px; background: rgba(255,255,255,0.12); margin: 16px 0; }
+
+    .cl-address {
+        display: flex; align-items: flex-start; gap: 14px;
+        color: rgba(255,255,255,0.8); font-size: 14px; line-height: 1.6;
+    }
+    .cl-address ion-icon { font-size: 20px; flex-shrink: 0; margin-top: 2px; color: rgba(255,255,255,0.5); }
+
+    .cl-socials { display: flex; gap: 8px; margin-top: 20px; }
+    .cl-social {
+        width: 36px; height: 36px; border-radius: 50%;
+        background: rgba(255,255,255,0.1);
+        display: flex; align-items: center; justify-content: center;
+        font-size: 16px; color: white; text-decoration: none;
+        transition: background 0.2s;
+    }
+    .cl-social:hover { background: rgba(255,255,255,0.25); }
+
+    /* Right panel */
+    .contact-right { padding: 48px 48px 0; flex: 1; background: #F5F7FB; }
+    .contact-right h2 { font-size: 26px; font-weight: 800; color: var(--color-text); margin-bottom: 6px; }
+    .contact-right > p { font-size: 15px; color: var(--color-text-light); margin-bottom: 36px; }
+
+    .cf-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .cf-group { margin-bottom: 20px; }
+    .cf-group label {
+        display: block; font-size: 13px; font-weight: 600;
+        color: var(--color-text); margin-bottom: 8px;
+    }
+    .cf-group label span { color: #e53935; margin-left: 2px; }
+    .cf-control {
+        width: 100%; border: 1.5px solid var(--color-border);
+        padding: 12px 16px; border-radius: 10px;
+        font-family: var(--font-main); font-size: 15px;
+        color: var(--color-text); outline: none;
+        transition: border-color 0.2s, box-shadow 0.2s;
+        background: white;
+    }
+    .cf-control:focus {
+        border-color: var(--color-primary);
+        box-shadow: 0 0 0 3px rgba(0,77,169,0.1);
+    }
+    .cf-control::placeholder { color: #b0b8c4; }
+    textarea.cf-control { resize: vertical; }
+
+    .cf-file-wrap {
+        border: 1.5px dashed var(--color-border);
+        border-radius: 10px; padding: 20px;
+        text-align: center; cursor: pointer;
+        transition: border-color 0.2s, background 0.2s;
+        position: relative; background: var(--color-bg-soft);
+    }
+    .cf-file-wrap:hover { border-color: var(--color-primary); background: #f0f5ff; }
+    .cf-file-wrap input { position: absolute; inset: 0; opacity: 0; cursor: pointer; width: 100%; height: 100%; }
+    .cf-file-icon { font-size: 28px; color: var(--color-primary); margin-bottom: 8px; display: block; }
+    .cf-file-text { font-size: 14px; font-weight: 600; color: var(--color-text); }
+    .cf-file-hint { font-size: 12px; color: var(--color-text-light); margin-top: 4px; }
+
+    .cf-submit {
+        width: 100%; padding: 16px; border: none;
+        background: var(--color-primary); color: white;
+        border-radius: 0 0 24px 0; font-family: var(--font-main);
+        font-size: 16px; font-weight: 700; cursor: pointer;
+        transition: all 0.3s ease; margin-top: 8px; display: block;
+    }
+    .cf-submit:hover { background: var(--color-primary-dark); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,77,169,0.3); }
+
+    .cf-success {
+        display: none; text-align: center; padding: 60px 20px;
+    }
+    .cf-success-icon { font-size: 64px; color: #25D366; display: block; margin-bottom: 16px; }
+    .cf-success h3 { font-size: 24px; color: var(--color-text); margin-bottom: 8px; }
+    .cf-success p  { color: var(--color-text-light); font-size: 15px; }
+
+    /* Office + Social rows */
+    .contact-offices { padding: 64px 0; background: white; }
+    .contact-offices h2 { text-align: center; margin-bottom: 48px; font-size: 32px; font-weight: 800; }
+    .office-card {
+        background: var(--color-bg-soft); border-radius: 16px;
+        padding: 32px; border: 1px solid var(--color-border);
+        display: flex; flex-direction: column; gap: 12px;
+    }
+    .office-card-icon { font-size: 32px; color: var(--color-primary); }
+    .office-card h4 { font-size: 17px; font-weight: 700; margin: 0; }
+    .office-card p  { font-size: 14px; color: var(--color-text-light); margin: 0; line-height: 1.6; }
+    .office-map-link {
+        font-size: 13px; font-weight: 700; color: var(--color-primary);
+        text-decoration: none; display: flex; align-items: center; gap: 6px;
+    }
+    .office-map-link:hover { text-decoration: underline; }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+        .contact-card { grid-template-columns: 300px 1fr; }
+    }
+    @media (max-width: 768px) {
+        .contact-hero h1 { font-size: 28px; }
+        .contact-card { flex-direction: column !important; }
+        .contact-left {
+            width: 100% !important;
+            flex: 0 0 100% !important;
+            padding: 32px 24px;
+        }
+        .contact-right { padding: 32px 24px 24px; }
+        .cf-row { grid-template-columns: 1fr; gap: 0; }
+    }
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="container">
+        <a href="index.html" class="logo">
+            <img src="logo.png" alt="Talentis" class="logo-img">
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <div class="mobile-menu-header">
+                <img src="logo.png" alt="Talentis" style="height:32px;">
+            </div>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+            <li><a href="contact.html" class="mobile-cta-link">📋 Post a Job Requirement</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</nav>
+<div class="nav-backdrop" id="navBackdrop"></div>
+
+<!-- HERO -->
+<header class="contact-hero">
+    <div class="container">
+        <p style="font-size:13px;color:rgba(255,255,255,0.5);margin-bottom:10px;">HOME &rsaquo; CONTACT US</p>
+        <h1>Contact Us</h1>
+        <p>We'd love to hear from you — candidates and companies alike.</p>
+    </div>
+</header>
+
+<!-- MAIN CONTACT CARD -->
+<section class="contact-main">
+    <div class="container">
+        <div class="contact-card" style="display:flex!important;flex-direction:row!important;align-items:stretch!important;overflow:hidden!important;">
+
+            <!-- LEFT — Info Panel -->
+            <div class="contact-left" style="padding-bottom:9999px!important;margin-bottom:-9999px!important;">
+                <h2>Get in Touch</h2>
+                <p>Reach out via call, WhatsApp or email. We have separate lines for job seekers and employers.</p>
+
+                <p class="cl-section-title">For Job Seekers</p>
+                <a href="tel:+919662266691" class="cl-row">
+                    <div class="cl-icon"><ion-icon name="call-outline"></ion-icon></div>
+                    <div>
+                        <div class="cl-text-value">+91 9662266691</div>
+                    </div>
+                </a>
+                <a href="https://wa.me/919662266691" target="_blank" class="cl-row">
+                    <div class="cl-icon"><ion-icon name="logo-whatsapp"></ion-icon></div>
+                    <div>
+                        <div class="cl-text-value">+91 9662266691</div>
+                    </div>
+                </a>
+                <a href="mailto:Cv@talentis.co.in" class="cl-row">
+                    <div class="cl-icon"><ion-icon name="mail-outline"></ion-icon></div>
+                    <div>
+                        <div class="cl-text-value">Cv@talentis.co.in</div>
+                    </div>
+                </a>
+
+                <div class="cl-divider"></div>
+
+                <p class="cl-section-title">For Employers</p>
+                <a href="tel:+919662266641" class="cl-row">
+                    <div class="cl-icon"><ion-icon name="call-outline"></ion-icon></div>
+                    <div>
+                        <div class="cl-text-value">+91 9662266641</div>
+                    </div>
+                </a>
+                <a href="https://wa.me/919662266641" target="_blank" class="cl-row">
+                    <div class="cl-icon"><ion-icon name="logo-whatsapp"></ion-icon></div>
+                    <div>
+                        <div class="cl-text-value">+91 9662266641</div>
+                    </div>
+                </a>
+                <a href="mailto:Contact@talentis.co.in" class="cl-row">
+                    <div class="cl-icon"><ion-icon name="mail-outline"></ion-icon></div>
+                    <div>
+                        <div class="cl-text-value">Contact@talentis.co.in</div>
+                    </div>
+                </a>
+
+                <div class="cl-divider"></div>
+
+                <div class="cl-address">
+                    <ion-icon name="location-outline"></ion-icon>
+                    <span>Office No. B401, Sonorous B Wing,<br>Vapi East, Vapi, Gujarat – 396191</span>
+                </div>
+
+                <div class="cl-socials">
+                    <a href="https://www.linkedin.com/company/talentishrsolutions/" target="_blank" class="cl-social"><ion-icon name="logo-linkedin"></ion-icon></a>
+                    <a href="https://www.instagram.com/talentis.hr" target="_blank" class="cl-social"><ion-icon name="logo-instagram"></ion-icon></a>
+                    <a href="https://www.facebook.com/share/1CUwtzhLUj/" target="_blank" class="cl-social"><ion-icon name="logo-facebook"></ion-icon></a>
+                    <a href="https://x.com/talentishr" target="_blank" class="cl-social"><ion-icon name="logo-twitter"></ion-icon></a>
+                </div>
+            </div>
+
+            <!-- RIGHT — Form -->
+            <div class="contact-right">
+                <h2>Send Us a Message</h2>
+                <p>Fill in the form and we'll get back to you within 24 hours.</p>
+
+                <div class="cf-success" id="cfSuccess">
+                    <ion-icon name="checkmark-circle" class="cf-success-icon"></ion-icon>
+                    <h3>Message Sent!</h3>
+                    <p>Thank you for reaching out. We'll respond within 24 hours.</p>
+                </div>
+
+                <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+                    <input type="hidden" name="access_key" value="3a749866-0691-4693-b41d-06e82ea3a0a9">
+                    <input type="hidden" name="subject" value="New Lead from Talentis Website">
+                    <input type="hidden" name="redirect" value="false">
+                    <input type="hidden" name="to" value="cv@talentis.co.in">
+                    <input type="hidden" name="from_name" value="Talentis Website Contact Form">
+                    <div class="cf-row">
+                        <div class="cf-group">
+                            <label>Full Name <span>*</span></label>
+                            <input type="text" name="name" class="cf-control" placeholder="Your full name" required>
+                        </div>
+                        <div class="cf-group">
+                            <label>Phone Number <span>*</span></label>
+                            <input type="tel" name="phone" class="cf-control" placeholder="+91 00000 00000" required>
+                        </div>
+                    </div>
+                    <div class="cf-group">
+                        <label>Email Address</label>
+                        <input type="email" name="email" class="cf-control" placeholder="you@example.com">
+                    </div>
+                    <div class="cf-group">
+                        <label>I am a</label>
+                        <select name="role" class="cf-control">
+                            <option value="">Select one</option>
+                            <option value="Job Seeker — Fresher">Job Seeker — Fresher</option>
+                            <option value="Job Seeker — Experienced">Job Seeker — Experienced</option>
+                            <option value="Employer / Company">Employer / Company</option>
+                        </select>
+                    </div>
+                    <div class="cf-group">
+                        <label>Message / Requirement</label>
+                        <textarea name="message" class="cf-control" rows="4" placeholder="Tell us how we can help you..."></textarea>
+                    </div>
+                    <div class="cf-group">
+                        <label>Upload Resume <span style="color:var(--color-text-light);font-weight:400;">(Optional)</span></label>
+                        <div class="cf-file-wrap">
+                            <input type="file" name="attachment" accept=".pdf,.doc,.docx" id="resumeFile">
+                            <ion-icon name="cloud-upload-outline" class="cf-file-icon"></ion-icon>
+                            <div class="cf-file-text" id="resumeFileText">Click to upload or drag & drop</div>
+                            <div class="cf-file-hint">PDF, DOC, DOCX — Max 5MB</div>
+                        </div>
+                    </div>
+                    <p id="formFeedback" style="display:none; color:#e53935; font-size:14px; margin-bottom:12px;"></p>
+                    <button type="submit" class="cf-submit" id="formSubmitBtn" style="margin-bottom:0;">Send Message →</button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+
+
+<!-- FOOTER -->
+<footer class="site-footer">
+    <div class="sf-top">
+        <div class="container sf-top-inner">
+            <div class="sf-brand">
+                <img src="logo.png" alt="Talentis HR Solutions" class="sf-logo">
+                <p class="sf-tagline">Specialized in Pharma &amp; Chemical industry placements across India.</p>
+                <div class="sf-socials">
+                    <a href="https://www.linkedin.com/company/talentishrsolutions/" target="_blank" class="sf-social" title="LinkedIn"><ion-icon name="logo-linkedin"></ion-icon></a>
+                    <a href="https://www.instagram.com/talentis.hr" target="_blank" class="sf-social" title="Instagram"><ion-icon name="logo-instagram"></ion-icon></a>
+                    <a href="https://www.facebook.com/share/1CUwtzhLUj/" target="_blank" class="sf-social" title="Facebook"><ion-icon name="logo-facebook"></ion-icon></a>
+                    <a href="https://x.com/talentishr" target="_blank" class="sf-social" title="Twitter/X"><ion-icon name="logo-twitter"></ion-icon></a>
+                    <a href="https://whatsapp.com/channel/0029Vb6ogHp3QxS4BQHrQG1a" target="_blank" class="sf-social sf-social-wa" title="WhatsApp Channel"><ion-icon name="logo-whatsapp"></ion-icon></a>
+                </div>
+            </div>
+            <div class="sf-divider-v"></div>
+            <div class="sf-col">
+                <div class="sf-col-badge seekers">👤 For Job Seekers</div>
+                <a href="tel:+919662266691" class="sf-row">
+                    <div class="sf-icon"><ion-icon name="call-outline"></ion-icon></div>
+                    <div><div class="sf-row-label">Call Us</div><div class="sf-row-val">+91 96622 66691</div></div>
+                </a>
+                <a href="https://wa.me/919662266691" target="_blank" class="sf-row sf-row-wa">
+                    <div class="sf-icon"><ion-icon name="logo-whatsapp"></ion-icon></div>
+                    <div><div class="sf-row-label">WhatsApp</div><div class="sf-row-val">+91 96622 66691</div></div>
+                </a>
+                <a href="mailto:Cv@talentis.co.in" class="sf-row">
+                    <div class="sf-icon"><ion-icon name="mail-outline"></ion-icon></div>
+                    <div><div class="sf-row-label">Send Your CV</div><div class="sf-row-val">Cv@talentis.co.in</div></div>
+                </a>
+                <a href="contact.html" class="sf-cta sf-cta-primary">Send Your CV →</a>
+            </div>
+            <div class="sf-divider-v"></div>
+            <div class="sf-col">
+                <div class="sf-col-badge employers">🏢 For Employers</div>
+                <a href="tel:+919662266641" class="sf-row">
+                    <div class="sf-icon"><ion-icon name="call-outline"></ion-icon></div>
+                    <div><div class="sf-row-label">Call Us</div><div class="sf-row-val">+91 96622 66641</div></div>
+                </a>
+                <a href="https://wa.me/919662266641" target="_blank" class="sf-row sf-row-wa">
+                    <div class="sf-icon"><ion-icon name="logo-whatsapp"></ion-icon></div>
+                    <div><div class="sf-row-label">WhatsApp</div><div class="sf-row-val">+91 96622 66641</div></div>
+                </a>
+                <a href="mailto:Contact@talentis.co.in" class="sf-row">
+                    <div class="sf-icon"><ion-icon name="mail-outline"></ion-icon></div>
+                    <div><div class="sf-row-label">Post Requirement</div><div class="sf-row-val">Contact@talentis.co.in</div></div>
+                </a>
+                <a href="contact.html" class="sf-cta sf-cta-outline">Post a Requirement →</a>
+            </div>
+            <div class="sf-divider-v"></div>
+            <div class="sf-col sf-col-office">
+                <div class="sf-col-badge office">📍 Our Office</div>
+                <div class="sf-address">
+                    <ion-icon name="location-outline"></ion-icon>
+                    <span>4th Floor, B-401, Sonorous B-Wing,<br>Opp Circuit House,<br>Vapi – 396191, Gujarat</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="sf-bottom">
+        <div class="container sf-bottom-inner">
+            <p>© 2025 Talentis HR Solutions &nbsp;|&nbsp; Registered Office: 4th Floor, B-401, Sonorous B-Wing, Opp Circuit House, Vapi – 396191</p>
+            <p class="sf-bottom-right">Pharma &amp; Chemical Recruitment Specialists</p>
+        </div>
+    </div>
+</footer>
+
+<!-- SOCIAL SIDEBAR -->
+<div class="social-sidebar">
+    <a href="https://www.instagram.com/talentis.hr" target="_blank" class="social-sidebar-btn instagram"><ion-icon name="logo-instagram"></ion-icon></a>
+    <a href="https://www.facebook.com/share/1CUwtzhLUj/" target="_blank" class="social-sidebar-btn facebook"><ion-icon name="logo-facebook"></ion-icon></a>
+    <a href="https://www.linkedin.com/company/talentishrsolutions/" target="_blank" class="social-sidebar-btn linkedin"><ion-icon name="logo-linkedin"></ion-icon></a>
+    <a href="https://x.com/talentishr" target="_blank" class="social-sidebar-btn twitter"><ion-icon name="logo-twitter"></ion-icon></a>
+</div>
+
+<!-- CONTACT POPUP -->
+<div class="contact-popup-wrap" id="contactPopup" style="position:fixed!important;bottom:20px!important;right:20px!important;z-index:99999!important;">
+    <button class="contact-popup-trigger" id="contactPopupTrigger" aria-label="Contact Us">
+    <span class="trigger-closed">
+        <ion-icon name="chatbubble-ellipses-outline"></ion-icon>
+        Contact Us
+    </span>
+</button>
+    <div class="contact-popup-box" id="contactPopupBox">
+        <div class="contact-popup-header">
+            <div class="contact-popup-logo">
+                <img src="logo.png" alt="Talentis" style="height:28px;filter:brightness(0) invert(1);">
+            </div>
+            <p class="contact-popup-tagline">How can we help you today?</p>
+            <button class="contact-popup-close" id="contactPopupClose" aria-label="Close">
+                <ion-icon name="close-outline"></ion-icon>
+            </button>
+        </div>
+        <div class="contact-popup-body">
+            <div class="contact-popup-section">
+                <span class="contact-popup-section-label">👤 For Job Seekers</span>
+                <a href="tel:+919662266691" class="contact-popup-row">
+                    <div class="contact-popup-icon call-icon"><ion-icon name="call-outline"></ion-icon></div>
+                    <div><div class="contact-popup-value">+91 9662266691</div></div>
+                </a>
+                <a href="https://wa.me/919662266691" target="_blank" class="contact-popup-row whatsapp-row">
+                    <div class="contact-popup-icon wa-icon"><ion-icon name="logo-whatsapp"></ion-icon></div>
+                    <div><div class="contact-popup-value">+91 9662266691</div></div>
+                </a>
+                <a href="mailto:Cv@talentis.co.in" class="contact-popup-row">
+                    <div class="contact-popup-icon mail-icon"><ion-icon name="mail-outline"></ion-icon></div>
+                    <div><div class="contact-popup-value">Cv@talentis.co.in</div></div>
+                </a>
+            </div>
+            <div class="contact-popup-divider"></div>
+            <div class="contact-popup-section">
+                <span class="contact-popup-section-label">🏢 For Employers</span>
+                <a href="tel:+919662266641" class="contact-popup-row">
+                    <div class="contact-popup-icon call-icon"><ion-icon name="call-outline"></ion-icon></div>
+                    <div><div class="contact-popup-value">+91 9662266641</div></div>
+                </a>
+                <a href="https://wa.me/919662266641" target="_blank" class="contact-popup-row whatsapp-row">
+                    <div class="contact-popup-icon wa-icon"><ion-icon name="logo-whatsapp"></ion-icon></div>
+                    <div><div class="contact-popup-value">+91 9662266641</div></div>
+                </a>
+                <a href="mailto:Contact@talentis.co.in" class="contact-popup-row">
+                    <div class="contact-popup-icon mail-icon"><ion-icon name="mail-outline"></ion-icon></div>
+                    <div><div class="contact-popup-value">Contact@talentis.co.in</div></div>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
