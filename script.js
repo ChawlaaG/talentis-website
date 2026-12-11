@@ -25,6 +25,7 @@ document.addEventListener('DOMContentLoaded', function() {
         if (!navLinks || !hamburger) return;
         navLinks.classList.add('mobile-open');
         hamburger.classList.add('open');
+        hamburger.setAttribute('aria-expanded', 'true');
         backdrop.classList.add('active');
         document.body.style.overflow = 'hidden';
     }
@@ -32,6 +33,7 @@ document.addEventListener('DOMContentLoaded', function() {
         if (!navLinks || !hamburger) return;
         navLinks.classList.remove('mobile-open');
         hamburger.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', 'false');
         backdrop.classList.remove('active');
         document.body.style.overflow = '';
     }
@@ -159,6 +161,16 @@ document.addEventListener('DOMContentLoaded', function() {
     }
     document.addEventListener('click', function(e) {
         if (popupOpen && popupWrap && !popupWrap.contains(e.target)) {
+            closeContactPopup();
+        }
+    });
+
+    document.addEventListener('keydown', function(e) {
+        if (e.key !== 'Escape') return;
+        if (navLinks && navLinks.classList.contains('mobile-open')) {
+            closeMenu();
+        }
+        if (popupOpen) {
             closeContactPopup();
         }
     });

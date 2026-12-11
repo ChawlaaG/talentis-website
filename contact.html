@@ -15,10 +15,10 @@
         padding: 72px 0 48px;
     }
     .contact-hero nav-breadcrumb {
-        font-size: 13px; color: rgba(255,255,255,0.6); margin-bottom: 10px;
+        font-size: 13px; color: rgba(255,255,255,0.88); margin-bottom: 10px;
     }
     .contact-hero h1 { color: white; font-size: 42px; font-weight: 800; margin-bottom: 10px; }
-    .contact-hero p  { color: rgba(255,255,255,0.75); font-size: 16px; }
+    .contact-hero p  { color: rgba(255,255,255,0.9); font-size: 16px; }
 
     /* ── MAIN CONTACT CARD ── */
     .contact-main { padding: 40px 0 32px; background: #EEF2F8; }
@@ -49,11 +49,11 @@
         min-height: 100%;
     }
     .contact-left h2 { font-size: 26px; font-weight: 800; color: white; margin-bottom: 6px; }
-    .contact-left > p { color: rgba(255,255,255,0.7); font-size: 14px; margin-bottom: 28px; line-height: 1.5; }
+    .contact-left > p { color: rgba(255,255,255,0.88); font-size: 14px; margin-bottom: 28px; line-height: 1.5; }
 
     .cl-section-title {
         font-size: 11px; font-weight: 700; letter-spacing: 1.5px;
-        text-transform: uppercase; color: rgba(255,255,255,0.45);
+        text-transform: uppercase; color: rgba(255,255,255,0.85);
         margin-bottom: 10px; margin-top: 20px;
     }
     .cl-section-title:first-of-type { margin-top: 0; }
@@ -107,13 +107,17 @@
         width: 100%; border: 1.5px solid var(--color-border);
         padding: 12px 16px; border-radius: 10px;
         font-family: var(--font-main); font-size: 15px;
-        color: var(--color-text); outline: none;
+        color: var(--color-text);
         transition: border-color 0.2s, box-shadow 0.2s;
         background: white;
     }
     .cf-control:focus {
         border-color: var(--color-primary);
-        box-shadow: 0 0 0 3px rgba(0,77,169,0.1);
+        box-shadow: 0 0 0 3px rgba(0,77,169,0.12);
+    }
+    .cf-control:focus-visible {
+        outline: 2px solid var(--color-primary);
+        outline-offset: 2px;
     }
     .cf-control::placeholder { color: #b0b8c4; }
     textarea.cf-control { resize: vertical; }
@@ -275,10 +279,10 @@
                 </div>
 
                 <div class="cl-socials">
-                    <a href="https://www.linkedin.com/company/talentishrsolutions/" target="_blank" class="cl-social"><ion-icon name="logo-linkedin"></ion-icon></a>
-                    <a href="https://www.instagram.com/talentis.hr" target="_blank" class="cl-social"><ion-icon name="logo-instagram"></ion-icon></a>
-                    <a href="https://www.facebook.com/share/1CUwtzhLUj/" target="_blank" class="cl-social"><ion-icon name="logo-facebook"></ion-icon></a>
-                    <a href="https://x.com/talentishr" target="_blank" class="cl-social"><ion-icon name="logo-twitter"></ion-icon></a>
+                    <a href="https://www.linkedin.com/company/talentishrsolutions/" target="_blank" rel="noopener" class="cl-social" aria-label="Follow Talentis on LinkedIn" title="LinkedIn"><ion-icon name="logo-linkedin" aria-hidden="true"></ion-icon></a>
+                    <a href="https://www.instagram.com/talentis.hr" target="_blank" rel="noopener" class="cl-social" aria-label="Follow Talentis on Instagram" title="Instagram"><ion-icon name="logo-instagram" aria-hidden="true"></ion-icon></a>
+                    <a href="https://www.facebook.com/share/1CUwtzhLUj/" target="_blank" rel="noopener" class="cl-social" aria-label="Follow Talentis on Facebook" title="Facebook"><ion-icon name="logo-facebook" aria-hidden="true"></ion-icon></a>
+                    <a href="https://x.com/talentishr" target="_blank" rel="noopener" class="cl-social" aria-label="Follow Talentis on X" title="Twitter/X"><ion-icon name="logo-twitter" aria-hidden="true"></ion-icon></a>
                 </div>
             </div>
 
@@ -301,21 +305,21 @@
                     <input type="hidden" name="from_name" value="Talentis Website Contact Form">
                     <div class="cf-row">
                         <div class="cf-group">
-                            <label>Full Name <span>*</span></label>
-                            <input type="text" name="name" class="cf-control" placeholder="Your full name" required>
+                            <label for="cf_name">Full Name <span>*</span></label>
+                            <input type="text" id="cf_name" name="name" class="cf-control" placeholder="Your full name" required>
                         </div>
                         <div class="cf-group">
-                            <label>Phone Number <span>*</span></label>
-                            <input type="tel" name="phone" class="cf-control" placeholder="+91 00000 00000" required>
+                            <label for="cf_phone">Phone Number <span>*</span></label>
+                            <input type="tel" id="cf_phone" name="phone" class="cf-control" placeholder="+91 00000 00000" required>
                         </div>
                     </div>
                     <div class="cf-group">
-                        <label>Email Address</label>
-                        <input type="email" name="email" class="cf-control" placeholder="you@example.com">
+                        <label for="cf_email">Email Address</label>
+                        <input type="email" id="cf_email" name="email" class="cf-control" placeholder="you@example.com">
                     </div>
                     <div class="cf-group">
-                        <label>I am a</label>
-                        <select name="role" class="cf-control">
+                        <label for="cf_role">I am a</label>
+                        <select id="cf_role" name="role" class="cf-control">
                             <option value="">Select one</option>
                             <option value="Job Seeker — Fresher">Job Seeker — Fresher</option>
                             <option value="Job Seeker — Experienced">Job Seeker — Experienced</option>
@@ -323,18 +327,21 @@
                         </select>
                     </div>
                     <div class="cf-group">
-                        <label>Message / Requirement</label>
-                        <textarea name="message" class="cf-control" rows="4" placeholder="Tell us how we can help you..."></textarea>
+                        <label for="cf_message">Message / Requirement</label>
+                        <textarea id="cf_message" name="message" class="cf-control" rows="4" placeholder="Tell us how we can help you..."></textarea>
                     </div>
                     <div class="cf-group">
-                        <label>Upload Resume <span style="color:var(--color-text-light);font-weight:400;">(Optional)</span></label>
+                        <label for="resumeFile">Upload Resume <span style="color:var(--color-text-light);font-weight:400;">(Optional)</span></label>
                         <div class="cf-file-wrap">
-                            <input type="file" name="attachment" accept=".pdf,.doc,.docx" id="resumeFile">
-                            <ion-icon name="cloud-upload-outline" class="cf-file-icon"></ion-icon>
+                            <input type="file" name="attachment" accept=".pdf,.doc,.docx" id="resumeFile" aria-label="Upload resume (PDF, DOC, DOCX, Max 5MB)">
+                            <ion-icon name="cloud-upload-outline" class="cf-file-icon" aria-hidden="true"></ion-icon>
                             <div class="cf-file-text" id="resumeFileText">Click to upload or drag & drop</div>
                             <div class="cf-file-hint">PDF, DOC, DOCX — Max 5MB</div>
                         </div>
                     </div>
+                    <p style="font-size:12.5px; color:var(--color-text-light); line-height:1.6; margin-bottom:14px;">
+                        By submitting this enquiry or uploading your resume, you agree to our <a href="privacy-policy.html" style="color:var(--color-primary); text-decoration:underline; font-weight:600;">Privacy Policy</a> and <a href="terms.html" style="color:var(--color-primary); text-decoration:underline; font-weight:600;">Terms &amp; Conditions</a>. We use your details solely to coordinate recruitment and hiring responses.
+                    </p>
                     <p id="formFeedback" style="display:none; color:#e53935; font-size:14px; margin-bottom:12px;"></p>
                     <button type="submit" class="cf-submit" id="formSubmitBtn" style="margin-bottom:0;">Send Message →</button>
                 </form>
@@ -401,26 +408,30 @@
             <div class="sf-col sf-col-office">
                 <div class="sf-col-badge office">📍 Our Office</div>
                 <div class="sf-address">
-                    <ion-icon name="location-outline"></ion-icon>
-                    <span>4th Floor, B-401, Sonorous B-Wing,<br>Opp Circuit House,<br>Vapi – 396191, Gujarat</span>
+                    <ion-icon name="location-outline" aria-hidden="true"></ion-icon>
+                    <span>4th Floor, B-401, Sonorous B-Wing,<br>Opp Circuit House,<br>Vapi – 396191, Gujarat<br>GSTIN: Registration details available on request</span>
+                </div>
+                <div class="sf-nav-links">
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms &amp; Conditions</a>
                 </div>
             </div>
         </div>
     </div>
     <div class="sf-bottom">
         <div class="container sf-bottom-inner">
-            <p>© 2025 Talentis HR Solutions &nbsp;|&nbsp; Registered Office: 4th Floor, B-401, Sonorous B-Wing, Opp Circuit House, Vapi – 396191</p>
-            <p class="sf-bottom-right">Pharma &amp; Chemical Recruitment Specialists</p>
+            <p>© 2026 Talentis HR Solutions &nbsp;|&nbsp; Registered Office: 4th Floor, B-401, Sonorous B-Wing, Opp Circuit House, Vapi – 396191 &nbsp;|&nbsp; GSTIN: Registration details available on request</p>
+            <p class="sf-bottom-right"><a href="privacy-policy.html" style="color:inherit;text-decoration:underline;">Privacy Policy</a> &bull; <a href="terms.html" style="color:inherit;text-decoration:underline;">Terms &amp; Conditions</a></p>
         </div>
     </div>
 </footer>
 
 <!-- SOCIAL SIDEBAR -->
 <div class="social-sidebar">
-    <a href="https://www.instagram.com/talentis.hr" target="_blank" class="social-sidebar-btn instagram"><ion-icon name="logo-instagram"></ion-icon></a>
-    <a href="https://www.facebook.com/share/1CUwtzhLUj/" target="_blank" class="social-sidebar-btn facebook"><ion-icon name="logo-facebook"></ion-icon></a>
-    <a href="https://www.linkedin.com/company/talentishrsolutions/" target="_blank" class="social-sidebar-btn linkedin"><ion-icon name="logo-linkedin"></ion-icon></a>
-    <a href="https://x.com/talentishr" target="_blank" class="social-sidebar-btn twitter"><ion-icon name="logo-twitter"></ion-icon></a>
+    <a href="https://www.instagram.com/talentis.hr" target="_blank" rel="noopener" class="social-sidebar-btn instagram" aria-label="Follow Talentis on Instagram" title="Instagram"><ion-icon name="logo-instagram" aria-hidden="true"></ion-icon></a>
+    <a href="https://www.facebook.com/share/1CUwtzhLUj/" target="_blank" rel="noopener" class="social-sidebar-btn facebook" aria-label="Follow Talentis on Facebook" title="Facebook"><ion-icon name="logo-facebook" aria-hidden="true"></ion-icon></a>
+    <a href="https://www.linkedin.com/company/talentishrsolutions/" target="_blank" rel="noopener" class="social-sidebar-btn linkedin" aria-label="Follow Talentis on LinkedIn" title="LinkedIn"><ion-icon name="logo-linkedin" aria-hidden="true"></ion-icon></a>
+    <a href="https://x.com/talentishr" target="_blank" rel="noopener" class="social-sidebar-btn twitter" aria-label="Follow Talentis on X" title="Twitter/X"><ion-icon name="logo-twitter" aria-hidden="true"></ion-icon></a>
 </div>
 
 <!-- CONTACT POPUP -->

@@ -29,7 +29,7 @@
                 <li><a href="contact.html">Contact</a></li>
                 <li><a href="contact.html" class="mobile-cta-link">📋 Post a Job Requirement</a></li>
             </ul>
-            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
                 <span></span><span></span><span></span>
             </button>
         </div>
@@ -170,7 +170,7 @@
                 style="color:white;font-size:clamp(24px,4vw,34px);font-weight:800;text-align:center;margin-bottom:10px;">
                 How We Work With You</h2>
             <p
-                style="color:rgba(255,255,255,0.7);text-align:center;font-size:15px;max-width:520px;margin:0 auto 52px;line-height:1.6;">
+                style="color:rgba(255,255,255,0.88);text-align:center;font-size:15px;max-width:520px;margin:0 auto 52px;line-height:1.6;">
                 A simple, transparent process — completely free for candidates.</p>
             <div class="hww-mp-grid">
                 <div class="hww-mp-col">
@@ -331,8 +331,8 @@
             <p class="why-subtitle">Dedicated focus on Pharma & Chemical industry since day one.</p>
         </div>
         <div class="wyr-wrap">
-            <button class="wyr-btn" id="wyrPrev">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20">
+            <button class="wyr-btn" id="wyrPrev" aria-label="Previous reason">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20" aria-hidden="true">
                     <polyline points="15,18 9,12 15,6" />
                 </svg>
             </button>
@@ -375,8 +375,8 @@
                         </svg></div><span>Verified</span>
                 </div>
             </div>
-            <button class="wyr-btn" id="wyrNext">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20">
+            <button class="wyr-btn" id="wyrNext" aria-label="Next reason">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20" aria-hidden="true">
                     <polyline points="9,18 15,12 9,6" />
                 </svg>
             </button>
@@ -457,7 +457,7 @@
                 <a href="https://wa.me/919662266691" class="btn cta-btn-jobs">💬 WhatsApp for Jobs</a>
                 <a href="https://wa.me/919662266641" class="btn cta-btn-hire">💬 WhatsApp to Hire</a>
             </div>
-            <p style="margin-top:24px;font-size:13px;color:rgba(255,255,255,0.6);">Mon–Sat, 10 AM – 5.30 PM</p>
+            <p style="margin-top:24px;font-size:13px;color:rgba(255,255,255,0.88);">Mon–Sat, 10 AM – 5.30 PM</p>
         </div>
     </section>
 
@@ -495,8 +495,8 @@
         </div>
     </section>
 
-    <a href="https://wa.me/919662266691" class="whatsapp-float" target="_blank">
-        <ion-icon name="logo-whatsapp"></ion-icon>
+    <a href="https://wa.me/919662266691" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat with Talentis HR Solutions on WhatsApp">
+        <ion-icon name="logo-whatsapp" aria-hidden="true"></ion-icon>
     </a>
 
     <footer class="site-footer">
@@ -575,46 +575,48 @@
                 <div class="sf-col sf-col-office">
                     <div class="sf-col-badge office">📍 Our Office</div>
                     <div class="sf-address">
-                        <ion-icon name="location-outline"></ion-icon>
-                        <span>4th Floor, B-401, Sonorous B-Wing,<br>Opp Circuit House,<br>Vapi – 396191, Gujarat</span>
+                        <ion-icon name="location-outline" aria-hidden="true"></ion-icon>
+                        <span>4th Floor, B-401, Sonorous B-Wing,<br>Opp Circuit House,<br>Vapi – 396191, Gujarat<br>GSTIN: Registration details available on request</span>
+                    </div>
+                    <div class="sf-nav-links">
+                        <a href="privacy-policy.html">Privacy Policy</a>
+                        <a href="terms.html">Terms &amp; Conditions</a>
                     </div>
                 </div>
             </div>
         </div>
         <div class="sf-bottom">
             <div class="container sf-bottom-inner">
-                <p>© 2025 Talentis HR Solutions &nbsp;|&nbsp; Registered Office: 4th Floor, B-401, Sonorous B-Wing, Opp
-                    Circuit House, Vapi – 396191</p>
-                <p class="sf-bottom-right">Pharma &amp; Chemical Recruitment Specialists</p>
+                <p>© 2026 Talentis HR Solutions &nbsp;|&nbsp; Registered Office: 4th Floor, B-401, Sonorous B-Wing, Opp
+                    Circuit House, Vapi – 396191 &nbsp;|&nbsp; GSTIN: Registration details available on request</p>
+                <p class="sf-bottom-right"><a href="privacy-policy.html" style="color:inherit;text-decoration:underline;">Privacy Policy</a> &bull; <a href="terms.html" style="color:inherit;text-decoration:underline;">Terms &amp; Conditions</a></p>
             </div>
         </div>
     </footer>
 
     <div class="social-sidebar">
-        <a href="https://www.instagram.com/talentis.hr" target="_blank" class="social-sidebar-btn instagram"
-            title="Instagram">
-            <ion-icon name="logo-instagram"></ion-icon>
+        <a href="https://www.instagram.com/talentis.hr" target="_blank" rel="noopener" class="social-sidebar-btn instagram"
+            aria-label="Follow Talentis on Instagram" title="Instagram">
+            <ion-icon name="logo-instagram" aria-hidden="true"></ion-icon>
         </a>
-        <a href="https://www.facebook.com/share/1CUwtzhLUj/" target="_blank" class="social-sidebar-btn facebook"
-            title="Facebook">
-            <ion-icon name="logo-facebook"></ion-icon>
+        <a href="https://www.facebook.com/share/1CUwtzhLUj/" target="_blank" rel="noopener" class="social-sidebar-btn facebook"
+            aria-label="Follow Talentis on Facebook" title="Facebook">
+            <ion-icon name="logo-facebook" aria-hidden="true"></ion-icon>
         </a>
-        <a href="https://www.linkedin.com/company/talentishrsolutions/" target="_blank"
-            class="social-sidebar-btn linkedin" title="LinkedIn">
-            <ion-icon name="logo-linkedin"></ion-icon>
+        <a href="https://www.linkedin.com/company/talentishrsolutions/" target="_blank" rel="noopener"
+            class="social-sidebar-btn linkedin" aria-label="Follow Talentis on LinkedIn" title="LinkedIn">
+            <ion-icon name="logo-linkedin" aria-hidden="true"></ion-icon>
         </a>
-        <a href="https://x.com/talentishr" target="_blank" class="social-sidebar-btn twitter" title="Twitter/X">
-            <ion-icon name="logo-twitter"></ion-icon>
+        <a href="https://x.com/talentishr" target="_blank" rel="noopener" class="social-sidebar-btn twitter" aria-label="Follow Talentis on X" title="Twitter/X">
+            <ion-icon name="logo-twitter" aria-hidden="true"></ion-icon>
         </a>
     </div>
 
     <a href="#jobs" class="current-job-btn">
-        <ion-icon name="briefcase-outline"></ion-icon>
+        <ion-icon name="briefcase-outline" aria-hidden="true"></ion-icon>
         <span>Current Job Openings</span>
     </a>
 
-    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
-    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
     <script src="script.js"></script>
 
     <div class="contact-popup-wrap" id="contactPopup"
